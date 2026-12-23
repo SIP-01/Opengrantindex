@@ -1,5 +1,5 @@
 {
-  "ranAt": 1798033198,
+  "ranAt": 1798066403,
   "sources": [
     {
       "id": "nlnet",
@@ -7,7 +7,7 @@
       "items": 15,
       "new": 0,
       "errors": [],
-      "durationMs": 941
+      "durationMs": 1098
     },
     {
       "id": "sovereign-tech",
@@ -15,7 +15,7 @@
       "items": 0,
       "new": 0,
       "errors": [],
-      "durationMs": 1,
+      "durationMs": 0,
       "reason": "no supported adapter for endpoint kinds: html, sitemap"
     },
     {
@@ -33,7 +33,7 @@
       "items": 500,
       "new": 0,
       "errors": [],
-      "durationMs": 170
+      "durationMs": 447
     },
     {
       "id": "nsf",
@@ -41,7 +41,7 @@
       "items": 7,
       "new": 0,
       "errors": [],
-      "durationMs": 38
+      "durationMs": 111
     },
     {
       "id": "nih",
@@ -51,15 +51,17 @@
       "errors": [
         "https://grants.nih.gov/news/nih-guide-rss.xml: HTTP 404 Not Found for https://grants.nih.gov/news/nih-guide-rss.xml"
       ],
-      "durationMs": 293
+      "durationMs": 204
     },
     {
       "id": "eu-horizon",
       "status": "ok",
-      "items": 200,
+      "items": 0,
       "new": 0,
-      "errors": [],
-      "durationMs": 8405
+      "errors": [
+        "https://api.tech.ec.europa.eu/search-api/prod/rest/search page 1: The operation was aborted due to timeout"
+      ],
+      "durationMs": 90004
     },
     {
       "id": "gitcoin",
@@ -76,7 +78,7 @@
       "items": 29,
       "new": 0,
       "errors": [],
-      "durationMs": 109
+      "durationMs": 150
     },
     {
       "id": "opensats",
@@ -84,7 +86,7 @@
       "items": 9,
       "new": 0,
       "errors": [],
-      "durationMs": 72
+      "durationMs": 201
     },
     {
       "id": "mozilla",
@@ -92,7 +94,7 @@
       "items": 2,
       "new": 0,
       "errors": [],
-      "durationMs": 116
+      "durationMs": 248
     },
     {
       "id": "linux-foundation",
@@ -109,24 +111,24 @@
       "items": 0,
       "new": 0,
       "errors": [],
-      "durationMs": 0,
+      "durationMs": 1,
       "reason": "no supported adapter for endpoint kinds: graphql"
     },
     {
       "id": "github-bounties",
       "status": "ok",
       "items": 99,
-      "new": 14,
+      "new": 42,
       "errors": [],
-      "durationMs": 1967
+      "durationMs": 1437
     },
     {
       "id": "manifund",
       "status": "ok",
       "items": 100,
-      "new": 1,
+      "new": 12,
       "errors": [],
-      "durationMs": 1226
+      "durationMs": 1146
     },
     {
       "id": "nih-reporter",
@@ -134,7 +136,7 @@
       "items": 200,
       "new": 0,
       "errors": [],
-      "durationMs": 435
+      "durationMs": 388
     },
     {
       "id": "grantmakers-io",
@@ -167,9 +169,9 @@
       "id": "ukri",
       "status": "ok",
       "items": 20,
-      "new": 1,
+      "new": 0,
       "errors": [],
-      "durationMs": 589
+      "durationMs": 568
     },
     {
       "id": "wellcome",
@@ -231,7 +233,7 @@
       "items": 0,
       "new": 0,
       "errors": [],
-      "durationMs": 85
+      "durationMs": 104
     }
   ]
 }
