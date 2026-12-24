@@ -1,5 +1,5 @@
 {
-  "ranAt": 1798066403,
+  "ranAt": 1798091901,
   "sources": [
     {
       "id": "nlnet",
@@ -7,7 +7,7 @@
       "items": 15,
       "new": 0,
       "errors": [],
-      "durationMs": 1098
+      "durationMs": 1345
     },
     {
       "id": "sovereign-tech",
@@ -33,7 +33,7 @@
       "items": 500,
       "new": 0,
       "errors": [],
-      "durationMs": 447
+      "durationMs": 767
     },
     {
       "id": "nsf",
@@ -41,7 +41,7 @@
       "items": 7,
       "new": 0,
       "errors": [],
-      "durationMs": 111
+      "durationMs": 58
     },
     {
       "id": "nih",
@@ -51,7 +51,7 @@
       "errors": [
         "https://grants.nih.gov/news/nih-guide-rss.xml: HTTP 404 Not Found for https://grants.nih.gov/news/nih-guide-rss.xml"
       ],
-      "durationMs": 204
+      "durationMs": 314
     },
     {
       "id": "eu-horizon",
@@ -59,9 +59,9 @@
       "items": 0,
       "new": 0,
       "errors": [
-        "https://api.tech.ec.europa.eu/search-api/prod/rest/search page 1: The operation was aborted due to timeout"
+        "https://api.tech.ec.europa.eu/search-api/prod/rest/search page 1: HTTP 504 Gateway Timeout for https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=***&pageSize=50&pageNumber=1"
       ],
-      "durationMs": 90004
+      "durationMs": 61058
     },
     {
       "id": "gitcoin",
@@ -78,7 +78,7 @@
       "items": 29,
       "new": 0,
       "errors": [],
-      "durationMs": 150
+      "durationMs": 212
     },
     {
       "id": "opensats",
@@ -86,7 +86,7 @@
       "items": 9,
       "new": 0,
       "errors": [],
-      "durationMs": 201
+      "durationMs": 74
     },
     {
       "id": "mozilla",
@@ -94,7 +94,7 @@
       "items": 2,
       "new": 0,
       "errors": [],
-      "durationMs": 248
+      "durationMs": 387
     },
     {
       "id": "linux-foundation",
@@ -111,24 +111,24 @@
       "items": 0,
       "new": 0,
       "errors": [],
-      "durationMs": 1,
+      "durationMs": 0,
       "reason": "no supported adapter for endpoint kinds: graphql"
     },
     {
       "id": "github-bounties",
       "status": "ok",
       "items": 99,
-      "new": 42,
+      "new": 19,
       "errors": [],
-      "durationMs": 1437
+      "durationMs": 1588
     },
     {
       "id": "manifund",
       "status": "ok",
       "items": 100,
-      "new": 12,
+      "new": 6,
       "errors": [],
-      "durationMs": 1146
+      "durationMs": 414
     },
     {
       "id": "nih-reporter",
@@ -136,7 +136,7 @@
       "items": 200,
       "new": 0,
       "errors": [],
-      "durationMs": 388
+      "durationMs": 855
     },
     {
       "id": "grantmakers-io",
@@ -171,7 +171,7 @@
       "items": 20,
       "new": 0,
       "errors": [],
-      "durationMs": 568
+      "durationMs": 798
     },
     {
       "id": "wellcome",
@@ -233,7 +233,7 @@
       "items": 0,
       "new": 0,
       "errors": [],
-      "durationMs": 104
+      "durationMs": 103
     }
   ]
 }
