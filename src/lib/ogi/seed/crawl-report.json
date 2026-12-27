@@ -1,5 +1,5 @@
 {
-  "ranAt": 1798349889,
+  "ranAt": 1798376815,
   "sources": [
     {
       "id": "nlnet",
@@ -7,7 +7,7 @@
       "items": 17,
       "new": 0,
       "errors": [],
-      "durationMs": 1058
+      "durationMs": 1318
     },
     {
       "id": "sovereign-tech",
@@ -15,7 +15,7 @@
       "items": 0,
       "new": 0,
       "errors": [],
-      "durationMs": 0,
+      "durationMs": 1,
       "reason": "no supported adapter for endpoint kinds: html, sitemap"
     },
     {
@@ -33,15 +33,15 @@
       "items": 500,
       "new": 0,
       "errors": [],
-      "durationMs": 209
+      "durationMs": 678
     },
     {
       "id": "nsf",
       "status": "ok",
-      "items": 8,
+      "items": 9,
       "new": 0,
       "errors": [],
-      "durationMs": 37
+      "durationMs": 101
     },
     {
       "id": "nih",
@@ -51,7 +51,7 @@
       "errors": [
         "https://grants.nih.gov/news/nih-guide-rss.xml: HTTP 404 Not Found for https://grants.nih.gov/news/nih-guide-rss.xml"
       ],
-      "durationMs": 217
+      "durationMs": 447
     },
     {
       "id": "eu-horizon",
@@ -59,9 +59,9 @@
       "items": 0,
       "new": 0,
       "errors": [
-        "https://api.tech.ec.europa.eu/search-api/prod/rest/search page 1: The operation was aborted due to timeout"
+        "https://api.tech.ec.europa.eu/search-api/prod/rest/search page 1: HTTP 504 Gateway Timeout for https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=***&pageSize=50&pageNumber=1"
       ],
-      "durationMs": 75353
+      "durationMs": 75593
     },
     {
       "id": "gitcoin",
@@ -78,7 +78,7 @@
       "items": 32,
       "new": 0,
       "errors": [],
-      "durationMs": 84
+      "durationMs": 205
     },
     {
       "id": "opensats",
@@ -86,7 +86,7 @@
       "items": 8,
       "new": 0,
       "errors": [],
-      "durationMs": 75
+      "durationMs": 215
     },
     {
       "id": "mozilla",
@@ -94,7 +94,7 @@
       "items": 2,
       "new": 0,
       "errors": [],
-      "durationMs": 136
+      "durationMs": 419
     },
     {
       "id": "linux-foundation",
@@ -118,17 +118,17 @@
       "id": "github-bounties",
       "status": "ok",
       "items": 100,
-      "new": 30,
+      "new": 22,
       "errors": [],
-      "durationMs": 995
+      "durationMs": 1349
     },
     {
       "id": "manifund",
       "status": "ok",
       "items": 100,
-      "new": 8,
+      "new": 7,
       "errors": [],
-      "durationMs": 698
+      "durationMs": 452
     },
     {
       "id": "nih-reporter",
@@ -136,7 +136,7 @@
       "items": 200,
       "new": 0,
       "errors": [],
-      "durationMs": 366
+      "durationMs": 811
     },
     {
       "id": "grantmakers-io",
@@ -171,7 +171,7 @@
       "items": 20,
       "new": 0,
       "errors": [],
-      "durationMs": 553
+      "durationMs": 893
     },
     {
       "id": "wellcome",
@@ -188,7 +188,7 @@
       "items": 0,
       "new": 0,
       "errors": [],
-      "durationMs": 0,
+      "durationMs": 1,
       "reason": "no supported adapter for endpoint kinds: html"
     },
     {
@@ -197,7 +197,7 @@
       "items": 0,
       "new": 0,
       "errors": [],
-      "durationMs": 1,
+      "durationMs": 0,
       "reason": "no supported adapter for endpoint kinds: api"
     },
     {
@@ -233,7 +233,7 @@
       "items": 0,
       "new": 0,
       "errors": [],
-      "durationMs": 63
+      "durationMs": 171
     }
   ]
 }
