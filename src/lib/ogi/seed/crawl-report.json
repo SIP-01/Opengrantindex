@@ -1,5 +1,5 @@
 {
-  "ranAt": 1798611123,
+  "ranAt": 1798639987,
   "sources": [
     {
       "id": "nlnet",
@@ -7,7 +7,7 @@
       "items": 17,
       "new": 0,
       "errors": [],
-      "durationMs": 1014
+      "durationMs": 932
     },
     {
       "id": "sovereign-tech",
@@ -33,15 +33,15 @@
       "items": 500,
       "new": 0,
       "errors": [],
-      "durationMs": 269
+      "durationMs": 279
     },
     {
       "id": "nsf",
       "status": "ok",
-      "items": 9,
-      "new": 0,
+      "items": 10,
+      "new": 1,
       "errors": [],
-      "durationMs": 194
+      "durationMs": 155
     },
     {
       "id": "nih",
@@ -51,7 +51,7 @@
       "errors": [
         "https://grants.nih.gov/news/nih-guide-rss.xml: HTTP 404 Not Found for https://grants.nih.gov/news/nih-guide-rss.xml"
       ],
-      "durationMs": 178
+      "durationMs": 206
     },
     {
       "id": "eu-horizon",
@@ -59,7 +59,7 @@
       "items": 200,
       "new": 0,
       "errors": [],
-      "durationMs": 8503
+      "durationMs": 8602
     },
     {
       "id": "gitcoin",
@@ -76,7 +76,7 @@
       "items": 32,
       "new": 0,
       "errors": [],
-      "durationMs": 90
+      "durationMs": 98
     },
     {
       "id": "opensats",
@@ -84,7 +84,7 @@
       "items": 8,
       "new": 0,
       "errors": [],
-      "durationMs": 59
+      "durationMs": 115
     },
     {
       "id": "mozilla",
@@ -92,7 +92,7 @@
       "items": 2,
       "new": 0,
       "errors": [],
-      "durationMs": 152
+      "durationMs": 240
     },
     {
       "id": "linux-foundation",
@@ -115,18 +115,18 @@
     {
       "id": "github-bounties",
       "status": "ok",
-      "items": 95,
-      "new": 1,
+      "items": 96,
+      "new": 0,
       "errors": [],
-      "durationMs": 1373
+      "durationMs": 1742
     },
     {
       "id": "manifund",
       "status": "ok",
       "items": 100,
-      "new": 3,
+      "new": 13,
       "errors": [],
-      "durationMs": 634
+      "durationMs": 1173
     },
     {
       "id": "nih-reporter",
@@ -134,7 +134,7 @@
       "items": 200,
       "new": 0,
       "errors": [],
-      "durationMs": 258
+      "durationMs": 238
     },
     {
       "id": "grantmakers-io",
@@ -160,7 +160,7 @@
       "items": 0,
       "new": 0,
       "errors": [],
-      "durationMs": 1,
+      "durationMs": 0,
       "reason": "no supported adapter for endpoint kinds: html"
     },
     {
@@ -169,7 +169,7 @@
       "items": 20,
       "new": 0,
       "errors": [],
-      "durationMs": 699
+      "durationMs": 684
     },
     {
       "id": "wellcome",
@@ -231,7 +231,7 @@
       "items": 0,
       "new": 0,
       "errors": [],
-      "durationMs": 40
+      "durationMs": 138
     }
   ]
 }
